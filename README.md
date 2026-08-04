@@ -92,15 +92,7 @@ Screenshots: see [`/screenshots`](./screenshots)
 
 ---
 
-## 📁 Repo Structure
-```
-├── README.md
-├── topology.png
-├── configs/
-│   ├── R1-config.txt
-│   └── R2-config.txt
-└── screenshots/
-    ├── topology.png
+
     ├── routing-table-R1.png
     ├── routing-table-R2.png
     └── ping-test.png
