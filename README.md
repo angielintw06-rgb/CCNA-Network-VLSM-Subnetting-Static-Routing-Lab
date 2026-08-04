@@ -90,10 +90,4 @@ ping 192.168.5.209
 Screenshots: see [`/screenshots`](./screenshots)
 
 
----
 
-
-    ├── routing-table-R1.png
-    ├── routing-table-R2.png
-    └── ping-test.png
-```
