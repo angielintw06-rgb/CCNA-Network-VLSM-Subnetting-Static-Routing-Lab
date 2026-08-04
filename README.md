@@ -8,7 +8,7 @@ This lab subnets a single 192.168.5.0/24 network into five variably-sized subnet
 ## 🗺️ Topology
 
 ![Topology Diagram](topology.png)
-*(Screenshot 1 — completed Packet Tracer topology)*
+
 
 **Devices:** R1, R2 (point-to-point link between them), 4 LANs (LAN1–LAN4), PC1–PC4
 
