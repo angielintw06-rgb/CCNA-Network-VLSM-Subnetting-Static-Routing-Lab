@@ -69,15 +69,12 @@ ip route 192.168.5.0 255.255.255.128 192.168.5.225
 ip route 192.168.5.128 255.255.255.192 192.168.5.225
 ```
 
-**Why:** Each router only knows about its own directly connected LANs by default. The static routes tell R1 how to reach LAN3/LAN4 (behind R2) via the point-to-point link, and tell R2 how to reach LAN1/LAN2 (behind R1) via the same link.
 
 Full configs: see [`/configs`](./configs)
 
 ---
 
 ## ✅ Verification
-
-Commands used:
 ```
 show ip interface brief
 show ip route
@@ -85,7 +82,6 @@ ping 192.168.5.193
 ping 192.168.5.209
 ```
 
-`show ip route` on R1 confirms directly connected LANs (`C`) and static routes (`S`) pointing to R2's LANs via 192.168.5.226. R2's table mirrors this in the opposite direction.
 
 Screenshots: see [`/screenshots`](./screenshots)
 
